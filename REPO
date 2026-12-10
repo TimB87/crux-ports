@@ -102,9 +102,9 @@ f:40904e647ccce891f96a4dca52425292:python3-pybluez/no-2to3.patch
 f:6bc4c932ce59753774f1a8b35a97f168:python3-pybluez/427.patch
 f:c1960189509daf636a6d842893115db9:python3-pybluez/.signature
 f:c32ba7eaedb41fb2a93fb3da254591e9:python3-pybluez/Pkgfile
-f:02abd66640473ceee08d74973b4d3647:python3-pylibacl/.footprint
-f:af44244e472fb5fee453347eb654fa19:python3-pylibacl/.signature
-f:bb09b208e2207568cce5523e21d9b942:python3-pylibacl/Pkgfile
+f:969c3c9fc4ba2b9900c062987f6afbb8:python3-pylibacl/.footprint
+f:7d68bd4d177174404225b7397a54b444:python3-pylibacl/Pkgfile
+f:6572d982b3c1eed172964e0808d77471:python3-pylibacl/.signature
 f:3c663ceedf3cb0e79e0c0d56f0a2a102:python3-pyudev/.footprint
 f:3db5748bb566d89e0125b14b89647a2e:python3-pyudev/.signature
 f:335a5192552b8265a9112760776ae572:python3-pyudev/Pkgfile

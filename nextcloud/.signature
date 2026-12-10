@@ -1,7 +1,7 @@
 untrusted comment: verify with /etc/ports/tb.pub
-RWSXjYMPO7mZwGjShAjoC9+m1xUvptVtJzo9Ca+kPHZrZ4ysYdHEbJgjx7y4ergvmXmo2mVDQELYIFj4kSuKKjUxBaePB8c1igg=
-SHA256 (Pkgfile) = 3285ec4015449eed5fbcc0df71e03be264448699fc8a304f2c1995c5045a4302
-SHA256 (.footprint) = ad04c9398009339119ee9a3dc929986604b12ed550ef901653147e4f5544199d
-SHA256 (nextcloud-35.0.3.tar.bz2) = 58401440ce81b7f8d445a8c2a8027572b616ef83592f96b121fd15ec8a1aed35
+RWSXjYMPO7mZwHmekYw7YIBpcFBH8l5oodEZ5NUJo9CxLxhRsb8RJsXn8VPE0D4Wh8LRe7GMH14ISMRAgccdG7lQgPns6o9bYwo=
+SHA256 (Pkgfile) = 51978a0a90e2ba6d424f71709f8e393ab08f34d62211a3421ce891691ddbfa63
+SHA256 (.footprint) = 97f2b67456587fe0ddb326bb2c97ca0eae8c2dd32277fa64fe02bb2ac343fc22
+SHA256 (nextcloud-35.0.4.tar.bz2) = 512ba61a58aa033d42c1fe672637c26c3826b78684e18260f1447a55d3d1d5ec
 SHA256 (nextcloud.config.php) = 2ff8a9c376bdf3362da628f2cfae4faa96a90f3552caadd878238b5cc7d6fe45
 SHA256 (disable-integrity-check-as-default.patch) = 482b7256f9f155c8f721ab192702e965e79e8307c74f1ef5e4d79bdec57489b6

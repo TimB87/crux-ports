@@ -107,6 +107,8 @@ drwxr-xr-x	root/root	usr/share/argyllcms/ref/
 -rw-r--r--	root/root	usr/share/argyllcms/ref/ISO12641_2_3_2.cht
 -rw-r--r--	root/root	usr/share/argyllcms/ref/ISO12641_2_3_3.cht
 -rw-r--r--	root/root	usr/share/argyllcms/ref/LaserSoftDCPro.cht
+-rw-r--r--	root/root	usr/share/argyllcms/ref/MLG.cht
+-rw-r--r--	root/root	usr/share/argyllcms/ref/MLG.cie
 -rw-r--r--	root/root	usr/share/argyllcms/ref/Office.sp
 -rw-r--r--	root/root	usr/share/argyllcms/ref/ProPhoto.icm
 -rw-r--r--	root/root	usr/share/argyllcms/ref/ProPhotoLin.icm

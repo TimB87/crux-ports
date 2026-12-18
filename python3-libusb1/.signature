@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/tb.pub
-RWSXjYMPO7mZwB1Yg9i+SRrgAG3hHzsC11cuKt0837Dm3NWsfMHDjrvKt+nQfFBZdXo2MJaxjCXXxwql/r8MlFgq5F47+Z8SOAU=
-SHA256 (Pkgfile) = 0fbe7d294cb3907ade4ab85c3ced442ed6f2cfb3232add79b44f1fc9624e84ed
-SHA256 (.footprint) = ed28490f3b4c6b45d2dcb27d0f260b66d4e9f8364f267cbfa6959c6074e6ef87
-SHA256 (libusb1-3.3.1.tar.gz) = 3951d360f2daf0e0eacf839e15d2d1d2f4f5e7830231eb3188eeffef2dd17bad
+RWSXjYMPO7mZwG06/TnpXPjhUWXWW2qTAkaX6K7w4JvB/a5zNJCBXKnNZ+uHhCmpLcjbwDH/OYkGocd7KK5nIW9acS038YQ4/Ag=
+SHA256 (Pkgfile) = 359b993b3c41a79d52f693db7dde2eb2e7eec5c3be7634edbb6f51cf6c89109c
+SHA256 (.footprint) = c197d86b4ebe3df3f42d50bb706bbc9de8f69e9cdadd3d675e7ae896debae307
+SHA256 (libusb1-3.4.0.tar.gz) = 9cf5638506d54f21bf36550d97ea63189111a23c4d8078f630103a2052135f45

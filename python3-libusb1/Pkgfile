@@ -4,7 +4,7 @@
 # Depends on: libusb python3-vdf python3-wheel
 
 name=python3-libusb1
-version=3.3.1
+version=3.4.0
 release=1
 source=(https://pypi.org/packages/source/l/libusb1/libusb1-$version.tar.gz)
 

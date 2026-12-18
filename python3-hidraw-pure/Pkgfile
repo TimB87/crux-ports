@@ -1,5 +1,5 @@
 # Description: Pure-python linux hidraw bindings
-# URL: https://pypi.org/project/hidraw-pure/
+# URL: https://github.com/vpelletier/python-hidraw
 # Maintainer: Tim Biermann, tbier at posteo dot de
 # Depends on: python3-ioctl-opt
 

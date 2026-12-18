@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/tb.pub
-RWSXjYMPO7mZwGdAXtgJlpKa98dtYuxS4K8IBM1vyp30ann5mS6yTB7TgfGFmEbic7OgqepyWY99eQMHR0lzdK4RIfRBL/P4VQ4=
-SHA256 (Pkgfile) = b7ddb103788163343602675bddddc4349a51edd625f3817a7f08b42737eb7537
+RWSXjYMPO7mZwIu4QUm4ygS1j5r8TsE8G0wmlRaHpCXtgfJVEeq23EzLNyMpUbFEtJp4lTdpgjocnqT0Uebo39HQH54jjxjv8gg=
+SHA256 (Pkgfile) = 7150a99bce679568cc2aba124ace9eec2b9f1538b9887159db9eebb6a9a1981a
 SHA256 (.footprint) = 82f3102de81c48781c77db86d79d7dc61829ee44c3b5356ebfec3318df2f9bb5
-SHA256 (go-mtpfs-1.0.0.tar.gz) = 47060acf74c9f7a612f492c041c9463efb37eab4f9a74eca96686ed61bbbe7ec
+SHA256 (go-mtpfs-1.0.1.tar.gz) = ff71e850dff1b986b65d140dd1cdc79b236696c6153d07bea817d37920fedff7

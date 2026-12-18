@@ -35,6 +35,7 @@ drwxr-xr-x	root/root	usr/include/php/Zend/Optimizer/
 -rw-r--r--	root/root	usr/include/php/Zend/zend_atomic.h
 -rw-r--r--	root/root	usr/include/php/Zend/zend_attributes.h
 -rw-r--r--	root/root	usr/include/php/Zend/zend_attributes_arginfo.h
+-rw-r--r--	root/root	usr/include/php/Zend/zend_autoload.h
 -rw-r--r--	root/root	usr/include/php/Zend/zend_bitset.h
 -rw-r--r--	root/root	usr/include/php/Zend/zend_build.h
 -rw-r--r--	root/root	usr/include/php/Zend/zend_builtin_functions.h
@@ -94,6 +95,8 @@ drwxr-xr-x	root/root	usr/include/php/Zend/Optimizer/
 -rw-r--r--	root/root	usr/include/php/Zend/zend_objects_API.h
 -rw-r--r--	root/root	usr/include/php/Zend/zend_observer.h
 -rw-r--r--	root/root	usr/include/php/Zend/zend_operators.h
+-rw-r--r--	root/root	usr/include/php/Zend/zend_partial.h
+-rw-r--r--	root/root	usr/include/php/Zend/zend_perf_stat.h
 -rw-r--r--	root/root	usr/include/php/Zend/zend_portability.h
 -rw-r--r--	root/root	usr/include/php/Zend/zend_property_hooks.h
 -rw-r--r--	root/root	usr/include/php/Zend/zend_ptr_stack.h
@@ -205,6 +208,7 @@ drwxr-xr-x	root/root	usr/include/php/ext/random/
 -rw-r--r--	root/root	usr/include/php/ext/random/php_random.h
 -rw-r--r--	root/root	usr/include/php/ext/random/php_random_csprng.h
 -rw-r--r--	root/root	usr/include/php/ext/random/php_random_uint128.h
+-rw-r--r--	root/root	usr/include/php/ext/random/random_decl.h
 drwxr-xr-x	root/root	usr/include/php/ext/session/
 -rw-r--r--	root/root	usr/include/php/ext/session/mod_files.h
 -rw-r--r--	root/root	usr/include/php/ext/session/mod_user.h
@@ -227,6 +231,7 @@ drwxr-xr-x	root/root	usr/include/php/ext/standard/
 -rw-r--r--	root/root	usr/include/php/ext/standard/base64.h
 -rw-r--r--	root/root	usr/include/php/ext/standard/basic_functions.h
 -rw-r--r--	root/root	usr/include/php/ext/standard/basic_functions_arginfo.h
+-rw-r--r--	root/root	usr/include/php/ext/standard/basic_functions_decl.h
 -rw-r--r--	root/root	usr/include/php/ext/standard/crc32.h
 -rw-r--r--	root/root	usr/include/php/ext/standard/crc32_x86.h
 -rw-r--r--	root/root	usr/include/php/ext/standard/credits.h
@@ -247,6 +252,9 @@ drwxr-xr-x	root/root	usr/include/php/ext/standard/
 -rw-r--r--	root/root	usr/include/php/ext/standard/html.h
 -rw-r--r--	root/root	usr/include/php/ext/standard/html_tables.h
 -rw-r--r--	root/root	usr/include/php/ext/standard/info.h
+-rw-r--r--	root/root	usr/include/php/ext/standard/io_poll.h
+-rw-r--r--	root/root	usr/include/php/ext/standard/io_poll_arginfo.h
+-rw-r--r--	root/root	usr/include/php/ext/standard/io_poll_decl.h
 -rw-r--r--	root/root	usr/include/php/ext/standard/md5.h
 -rw-r--r--	root/root	usr/include/php/ext/standard/pageinfo.h
 -rw-r--r--	root/root	usr/include/php/ext/standard/password_arginfo.h
@@ -285,6 +293,7 @@ drwxr-xr-x	root/root	usr/include/php/ext/standard/
 drwxr-xr-x	root/root	usr/include/php/ext/uri/
 -rw-r--r--	root/root	usr/include/php/ext/uri/php_uri.h
 -rw-r--r--	root/root	usr/include/php/ext/uri/php_uri_common.h
+-rw-r--r--	root/root	usr/include/php/ext/uri/php_uri_decl.h
 -rw-r--r--	root/root	usr/include/php/ext/uri/uri_parser_php_parse_url.h
 -rw-r--r--	root/root	usr/include/php/ext/uri/uri_parser_rfc3986.h
 -rw-r--r--	root/root	usr/include/php/ext/uri/uri_parser_whatwg.h
@@ -308,12 +317,14 @@ drwxr-xr-x	root/root	usr/include/php/main/
 -rw-r--r--	root/root	usr/include/php/main/php_globals.h
 -rw-r--r--	root/root	usr/include/php/main/php_ini.h
 -rw-r--r--	root/root	usr/include/php/main/php_ini_builder.h
+-rw-r--r--	root/root	usr/include/php/main/php_io.h
 -rw-r--r--	root/root	usr/include/php/main/php_main.h
 -rw-r--r--	root/root	usr/include/php/main/php_memory_streams.h
 -rw-r--r--	root/root	usr/include/php/main/php_network.h
 -rw-r--r--	root/root	usr/include/php/main/php_odbc_utils.h
 -rw-r--r--	root/root	usr/include/php/main/php_open_temporary_file.h
 -rw-r--r--	root/root	usr/include/php/main/php_output.h
+-rw-r--r--	root/root	usr/include/php/main/php_poll.h
 -rw-r--r--	root/root	usr/include/php/main/php_reentrancy.h
 -rw-r--r--	root/root	usr/include/php/main/php_scandir.h
 -rw-r--r--	root/root	usr/include/php/main/php_streams.h
@@ -326,6 +337,7 @@ drwxr-xr-x	root/root	usr/include/php/main/
 -rw-r--r--	root/root	usr/include/php/main/spprintf.h
 drwxr-xr-x	root/root	usr/include/php/main/streams/
 -rw-r--r--	root/root	usr/include/php/main/streams/php_stream_context.h
+-rw-r--r--	root/root	usr/include/php/main/streams/php_stream_errors.h
 -rw-r--r--	root/root	usr/include/php/main/streams/php_stream_filter_api.h
 -rw-r--r--	root/root	usr/include/php/main/streams/php_stream_glob_wrapper.h
 -rw-r--r--	root/root	usr/include/php/main/streams/php_stream_mmap.h
@@ -333,6 +345,8 @@ drwxr-xr-x	root/root	usr/include/php/main/streams/
 -rw-r--r--	root/root	usr/include/php/main/streams/php_stream_transport.h
 -rw-r--r--	root/root	usr/include/php/main/streams/php_stream_userspace.h
 -rw-r--r--	root/root	usr/include/php/main/streams/php_streams_int.h
+-rw-r--r--	root/root	usr/include/php/main/streams/stream_errors_arginfo.h
+-rw-r--r--	root/root	usr/include/php/main/streams/stream_errors_decl.h
 -rw-r--r--	root/root	usr/include/php/main/streams/userspace_arginfo.h
 drwxr-xr-x	root/root	usr/include/php/sapi/
 drwxr-xr-x	root/root	usr/include/php/sapi/cli/
@@ -350,6 +364,10 @@ drwxr-xr-x	root/root	usr/lib/php/build/
 -rw-r--r--	root/root	usr/lib/php/build/gen_stub.php
 -rw-r--r--	root/root	usr/lib/php/build/libtool.m4
 -rw-r--r--	root/root	usr/lib/php/build/ltmain.sh
+-rw-r--r--	root/root	usr/lib/php/build/ltoptions.m4
+-rw-r--r--	root/root	usr/lib/php/build/ltsugar.m4
+-rw-r--r--	root/root	usr/lib/php/build/ltversion.m4
+-rw-r--r--	root/root	usr/lib/php/build/lt~obsolete.m4
 -rw-r--r--	root/root	usr/lib/php/build/php.m4
 -rw-r--r--	root/root	usr/lib/php/build/php_cxx_compile_stdcxx.m4
 -rw-r--r--	root/root	usr/lib/php/build/phpize.m4

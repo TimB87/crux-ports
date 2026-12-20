@@ -30,8 +30,8 @@ d:python3-ioctl-opt
 d:python3-libusb1
 d:php-fpm
 f:c8541c6f67ae1748985ccee2b7ae8919:apcu/.footprint
-f:6417286059ffd20e069210f35d7463be:apcu/.signature
-f:abd2f5e8d5ebe03fb0c5ac1d0efdc429:apcu/Pkgfile
+f:d910f4b36ecd28134b6e6ba627b93f77:apcu/Pkgfile
+f:037264412d1549a25bf074933beff850:apcu/.signature
 f:d500d0389976ea0a0be72becae76817c:arc-kde-theme/.footprint
 f:825040daf38fbb5e335b8ed6b80240cb:arc-kde-theme/.signature
 f:65ffc87999f41cbc4c7fb0cc1a37b537:arc-kde-theme/Pkgfile

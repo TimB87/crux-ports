@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/tb.pub
-RWSXjYMPO7mZwPUwc7UdzkuZe9cekMNzljoa7m7RYnfYsYQONW7YxVhCePKZ3UaUpHyzK8WLSnAhgz4FSzfCINmr20EEp4ox7Qo=
-SHA256 (Pkgfile) = 5a7a7ff1d83ae8d2edc3b35b4a64e3f80ac5af42bf9917e45e24323f1f2eda56
+RWSXjYMPO7mZwN/eafGbVyR4eONYzIfNlC4tpSNujhxp9tTbIxvbQlcRyWkN++JNeCDhnJIX19Rp9nJe7B0M+IF5Sepnz00JQAc=
+SHA256 (Pkgfile) = 93afcabacb8422fb951b99bcf7cae71857e3abcccff5a424cbdc5e7e525ad0d2
 SHA256 (.footprint) = 98043c450fb7faf7d7618113a42e5057f5ec0ef9812bdf8bcf064e68dcd20fbb
-SHA256 (cargo-make-0.38.1.tar.gz) = 270f2809ea51f5bd5e055a5805640e73fb7dcf558e7843c5b1a5d5b1a8773119
+SHA256 (cargo-make-0.38.2.tar.gz) = 573f58495a9a34b55bf5f7ab49f545bccdcc4aecde817abbc4583b1a58fb52a8

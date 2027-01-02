@@ -39,8 +39,8 @@ f:67df1c3fb0b35a9e2b64e31a984e69f3:argyllcms/.footprint
 f:c462206c77f56e6891dfd1d398d3f645:argyllcms/Pkgfile
 f:d744884e8a09436858f5d8937757cf77:argyllcms/.signature
 f:151e0496d7140054ae1b6c55f2ff3a53:cargo-make/.footprint
-f:409f63e91dd7509bcb6ce1bbb891f9a9:cargo-make/Pkgfile
-f:35d6837467be3fcfea9938f6c67e0d88:cargo-make/.signature
+f:1ef4b3f15ade1845628c1702ee042a24:cargo-make/Pkgfile
+f:d99843b658cf2440e8cd7c6b27c51ecc:cargo-make/.signature
 f:71f72a5a424173a409cc36d04b5fe756:colord/.footprint
 f:74fdaac009afbf8e8a3a6d1e1b946709:colord/pre-install
 f:582008f215dee1cdd32ef159277150e4:colord/.signature
